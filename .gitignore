@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# Environment variables
+.env
+*.env
+!.env.example
+
+# macOS
+.DS_Store
+
+# React Native
+GymTrainer/node_modules/
+GymTrainer/ios/Pods/
+GymTrainer/ios/build/
+GymTrainer/android/build/
+GymTrainer/android/app/build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.orig
+.bundle

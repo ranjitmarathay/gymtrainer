@@ -1,0 +1,55 @@
+Gym Trainer iOS
+
+
+Goal: 
+
+Make an app that is a useful companion to your workouts.
+
+
+Objective: 
+
+Have a trainer on your iPhone that coaches you through your workout based on your energy levels, 
+what you "hit" last, and nutrition. 
+
+
+Frontend: 
+
+Let's stand up a simple react web application with a text input that then calls an LLM with specific prompts to help
+the user do two things:
+
+1. Know what the right questions to ask are
+2. Shares an immediate plan of what they should work out, eat, or recover.
+
+
+Backend: 
+
+We need the usual BS like authentication, etc.
+
+When they first login or when they see the first the main screen we should have a top level request. This request 
+should pull the users last workout, last meal, and maybe something else.
+
+This should populate as information on their screen and we should then be able to generate things that they can ask.
+
+This part is important because we can preload these responses in the background async, it also allows us to test the 
+usefulness of our prompts.
+
+What if we forget about login for a moment, and just focus on relying on a user's past history to inform their workouts for today.
+
+for example:
+
+the day before that     {workout: "legs", nutrition: "mendocino farms salad", sleep: "6 hours"}
+the day before          {workout: "biceps, back", nutrition: "cava bowl", sleep: "7 hours"}
+yesterday               {workout: "triceps, chest", nutrition: "sweet green", sleep: "5 hours"}
+today                   {workout: "cardio", nutrition: "truly mediterranean", sleep: "8 hours"}
+
+
+We feed all this information in as context and the LLM can decide based on a number of factors how the person should work out
+
+
+Later on we can do text to speech
+1. you literally tell your trainer all the workouts you can remember you did, what you ate and how you slept and what day you did them
+2. we set this up in a structured dataset
+
+
+
+
